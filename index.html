@@ -3,25 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <title>ChrisShop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500&display=swap" rel="stylesheet">
   <style>
-    body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
-    h1 { text-align: center; }
-    .container { display: flex; flex-wrap: wrap; justify-content: center; }
+    body { 
+      font-family: 'Noto Sans TC', sans-serif; 
+      margin: 0; 
+      background: linear-gradient(135deg, #f9f9f9, #e3f2fd);
+    }
+    header {
+      background: #1976d2;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      letter-spacing: 2px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .container { 
+      display: flex; 
+      flex-wrap: wrap; 
+      justify-content: center; 
+      padding: 30px;
+    }
     .product {
       border: 1px solid #ccc; 
-      border-radius: 10px;
+      border-radius: 15px;
       background: #fff;
-      padding: 15px;
-      margin: 10px;
-      width: 250px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin: 15px;
+      width: 260px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
     }
-    .product img { width: 100%; border-radius: 10px; }
-    .price { color: red; font-weight: bold; }
+    .product:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .product img { 
+      width: 100%; 
+      border-radius: 10px; 
+      margin-bottom: 10px;
+    }
+    .price { 
+      color: #d32f2f; 
+      font-weight: bold; 
+      font-size: 1.2em;
+    }
+    button {
+      background: #1976d2;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+      font-size: 1em;
+    }
+    button:hover {
+      background: #0d47a1;
+    }
   </style>
 </head>
 <body>
-  <h1>ChrisShop</h1>
+  <header>ChrisShop</header>
   <div class="container">
 
     <div class="product">
@@ -29,6 +74,7 @@
       <h2>商品名稱 1</h2>
       <p>這是商品的描述，可以寫特色：Christinna。</p>
       <p class="price">NT$ 500</p>
+      <button>立即購買</button>
     </div>
 
     <div class="product">
@@ -36,6 +82,7 @@
       <h2>商品名稱 2</h2>
       <p>這是商品的描述，可以寫特色：Jenny。</p>
       <p class="price">NT$ 1200</p>
+      <button>立即購買</button>
     </div>
 
     <div class="product">
@@ -43,6 +90,7 @@
       <h2>商品名稱 3</h2>
       <p>這是商品的描述，可以寫特色：Vivian。</p>
       <p class="price">NT$ 800</p>
+      <button>立即購買</button>
     </div>
 
   </div>
